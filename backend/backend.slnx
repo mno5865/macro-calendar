@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MacroCalendar.Api/MacroCalendar.Api.csproj" />
+  <Project Path="MacroCalendar.Application/MacroCalendar.Application.csproj" />
+  <Project Path="MacroCalendar.Core/MacroCalendar.Core.csproj" />
+  <Project Path="MacroCalendar.Infrastructure/MacroCalendar.Infrastructure.csproj" />
+  <Project Path="MacroCalendar.Tests/MacroCalculator.Tests.csproj" />
+</Solution>
